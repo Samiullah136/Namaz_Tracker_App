@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue_primary">#20349C</color>
+    <color name="blue_dark">#0A1139</color>
+
+    <!-- Semantic colors for themes -->
+    <color name="screen_background">#20349C</color>
+    <color name="content_background">#FFFFFF</color>
+    <color name="text_primary">#F1ECEC</color>
+    <color name="text_secondary">#CFD8DC</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="prayer_text">#000000</color>
+</resources>
